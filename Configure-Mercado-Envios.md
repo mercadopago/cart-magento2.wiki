@@ -19,7 +19,7 @@ This process will explain how to configure the module to accept Mercado Envios:
 
 ![MercadoEnvios Configuration](https://github.com/mercadopago/cart-magento2/raw/master/README.img/mercadoenvios.png?raw=true)
 
-* **Enabled**: Enables/disables this MercadoEnvios solution.
+* **Enabled**: Enables/disables this Mercado Envios solution.
 * **Title**: Sets up the shipping method label displayed in the shipping section in checkout process.
 * **Product attributes mapping**: Maps the system attributes with the dimensions and weight. Also allows to set up the attribute unit.
 * **Available shipping methods**: Sets up the shipping options visible in the checkout process.
