@@ -10,7 +10,7 @@ This process will explain how to configure the module to accept Mercado Envios:
 
 > 	IMPORTANT: Your Mercado Pago account must be of type **Seller**.
 
-2. Setup MercadoPago Standard Checkout following [these instructions](#checkout_standard).
+2. Setup Mercado Pago Standard Checkout (redirect, iframe or lightbox).
 
 3. Go to **Sales > Configuration > Sales > Shipping Methods > MercadoEnvios**.
 
