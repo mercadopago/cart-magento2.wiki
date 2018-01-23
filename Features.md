@@ -4,7 +4,6 @@ The module of Mercado Pago to Magento is integrated with the features and paymen
     * Split payments (Two cards)
     * [Mercado Envios](https://www.mercadopago.com.br/developers/en/solutions/payments/basic-checkout/receive-payments/)
     * [Refunds of Payments](https://www.mercadopago.com.br/developers/en/solutions/payments/basic-checkout/refund-cancel#refund)
-    * [Subscriptions](https://www.mercadopago.com.br/developers/en/solutions/payments/basic-checkout/subscriptions/)
 
 
 * Custom Checkout
