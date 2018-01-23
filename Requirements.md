@@ -15,10 +15,6 @@
 * Apache 2.x
 * Nginx 1.7.x
 
-### Hosting
-* Can execute crontab with PHP 5
-* Can override the .htaccess file
-
 ### PHP Versions
 * 5.6.x
 * 7.0.2
