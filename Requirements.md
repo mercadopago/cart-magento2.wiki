@@ -39,7 +39,8 @@ m* bstring
 * xml
 * xsl
 * zip
-* PHP 7 only:
+
+PHP 7 only:
    * json
    * iconv
 
