@@ -1,6 +1,6 @@
 This process will explain how to configure the module to accept payments with Basic Checkout in Redirect, Iframe or Lightbox:
 
-1. Go to **Stores > Configuration > Sales > Payment Methods**. Select **MercadoPago - Classic Checkout**.
+1. Go to **Stores > Configuration > Sales > Payment Methods**.
 
 2. To set up the credentials go to **Mercado Pago - Classic Checkout**, click in **Configure**. you will see the field **Client id** and **Client Secret**. You can get the credentials at the link:
 
