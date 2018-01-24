@@ -1,6 +1,6 @@
 This process will explain how to configure the module to accept payments with Checkout Custom with Credit Card and Tickets:
 
-1. Go to **Stores > Configuration > Sales > Payment Methods**. Select **MercadoPago - Custom Checkout**.
+1. Go to **Stores > Configuration > Sales > Payment Methods**.
 
 2. To set up the credentials go to **Mercado Pago - Custom Checkout**, you will see the field **Public Key** and **Access Token**. You can get the credentials at the link:
 
