@@ -1,18 +1,18 @@
-This process will explain how to configure the module to accept Mercado Envios:
+Este proceso explicará cómo configurar el módulo para aceptar Mercado Envios:
 
-1. First, You need to enable Mercado Envios in your Mercado Pago account.
+1. Es necesario habilitar el Mercado Envios en su cuenta Mercado Pago.
 
-	You can do this by accessing, according to your country, the link:
+	Puede hacer esto accediendo, de acuerdo con su país, el link:
 
 	* Argentina: http://shipping.mercadopago.com.ar/optin/doOptin
 	* Brasil: http://shipping.mercadopago.com.br/optin/doOptin
 	* Mexico: http://shipping.mercadopago.com.mx/optin/doOptin
 
-> 	IMPORTANT: Your Mercado Pago account must be of type **Seller**.
+> 	IMPORTANTE: Su cuenta de Mercado Pago tiene que ser del tipo **Vendedor**.
 
 2. Setup Mercado Pago Standard Checkout (redirect, iframe or lightbox).
 
-3. Go to **Sales > Configuration > Sales > Shipping Methods > MercadoEnvios**.
+3. Vaya al menú **Sales > Configuration > Sales > Shipping Methods > MercadoEnvios**.
 
 4. Setup the plugin:
 
