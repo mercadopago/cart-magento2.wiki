@@ -15,6 +15,4 @@ The module of Mercado Pago to Magento is integrated with the features and paymen
 
 
 * Other features
-    * Order update via Cron
     * Customizable success page
-    * Installments calculator
