@@ -6,7 +6,7 @@ This process will explain the installation of the Mercado Pago module via Compos
 
 > "repositories": [ { "type": "vcs", "url": "https://github.com/mercadopago/cart-magento2" } ]
 
-2. Execute composer command to download plugin package:
+2. Execute **composer** command to download plugin package:
 
 > composer require mercadopago/magento2-plugin
 
