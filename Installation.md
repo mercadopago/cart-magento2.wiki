@@ -4,7 +4,10 @@ This process will explain the installation of the Mercado Pago module via Compos
 
 1. Add repository to your Magento installation composer.json file:
 
-> "repositories": [ { "type": "vcs", "url": "https://github.com/mercadopago/cart-magento2" } ]
+  > "repositories": [ { "type": "vcs", "url": "https://github.com/mercadopago/cart-magento2" } ]\
+
+  or run the command:
+  > composer config repositories.repo-name vcs https://github.com/mercadopago/cart-magento2
 
 2. Execute **composer** command to download plugin package:
 
