@@ -6,6 +6,9 @@ Esse processo irá explicar a instalação do módulo Mercado Pago via Composer:
 
 > "repositories": [ { "type": "vcs", "url": "https://github.com/mercadopago/cart-magento2" } ]
 
+ou execute o comando:
+> composer config repositories.repo-name vcs https://github.com/mercadopago/cart-magento2
+
 2. Execute o comando do **composer** para baixar o plugin:
 
 > composer require mercadopago/magento2-plugin
