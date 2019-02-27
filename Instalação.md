@@ -8,7 +8,7 @@ Esse processo irá explicar a instalação do módulo Mercado Pago via Composer:
 
 > composer require mercadopago/magento2-plugin:2.*
 
-* Caso queira processar pagamentos com **Checkout Transparente (Custom)** Com cartão de crédito ou Boleto, utilize a versão 3.x do módulo, pois é a versão que esta melhor otimizada para esse checkout. Para isso execute o comando:
+* Caso queira processar pagamentos com **Checkout Transparente (Custom)** com Cartão de Crédito ou Boleto, utilize a versão 3.x do módulo. Essa versão esta melhor otimizada para esse tipo de checkout. Para isso execute o comando:
 
 > composer require mercadopago/magento2-plugin:3.*
 
