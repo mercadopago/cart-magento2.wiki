@@ -18,10 +18,8 @@ Welcome to the Magento Module Wiki of the Mercado Pago!
 * [Requisitos](Requisitos-en-Español)
 * [Funcionalidad](Funcionalidad)
 * [Instalación](Instalación)
-* Checkout Personalizado
-  * [Configuración de la Tarjeta de crédito y Tickets](Configuración-de-la-tarjeta-de-crédito-y-tickets)
-* Checkout Básico
-  * [Configurar el Checkout Redirect, Iframe y LightBox](Configurar-el-Checkout-Redirect,-Iframe-y-LightBox)
+* [Configuración de la Tarjeta de crédito y Tickets (Checkout Personalizado)](Configuración-de-la-tarjeta-de-crédito-y-tickets)
+* [Configurar el Checkout Redirect, Iframe y LightBox (Checkout Básico)](Configurar-el-Checkout-Redirect,-Iframe-y-LightBox)
 * [Configuración de estado de las notificaciones de Pago](Configuración-de-estado-de-las-notificaciones-de-Pago)
 * [FAQ](FAQ-Espanhol)
 * [Soporte técnico](Soporte-técnico)
@@ -32,10 +30,8 @@ Seja bem vindo a Wiki do Módulo Magento do Mercado Pago!
 * [Requisitos](Requisitos)
 * [Funcionalidades](Funcionalidades)
 * [Instalação](Instala%C3%A7%C3%A3o)
-* Checkout Custom (Transparente)
-  * [Configurando Cartão de Crédito e Boleto](Configura%C3%A7%C3%A3o-Checkout-Custom-(Cart%C3%A3o-de-Cr%C3%A9dito-e-Boleto))
-* Checkout Básico
-  * [Configurando o Checkout Redirect, Iframe e LightBox](Configurando-o-Checkout-Cl%C3%A1ssico-(Redirect,-Iframe-e-LightBox))
+* [Configurando Cartão de Crédito e Boleto (Checkout Transparente)](Configura%C3%A7%C3%A3o-Checkout-Custom-(Cart%C3%A3o-de-Cr%C3%A9dito-e-Boleto))
+* [Configurando o Checkout Redirect, Iframe e LightBox (Checkout Básico)](Configurando-o-Checkout-Cl%C3%A1ssico-(Redirect,-Iframe-e-LightBox))
 * [Configurações de status de Notificações de Pagamento](Configurações-de-status-de-Notificações-de-Pagamento)
 * [FAQ](FAQ-Portugues)
 * [Suporte](Suporte)
