@@ -5,10 +5,8 @@ Welcome to the Magento Module Wiki of the Mercado Pago!
 * [Requirements](Requirements)
 * [Features](Features)
 * [Installation](Installation)
-* Checkout Custom
-  * [Configure Credit Card and Ticket](Configure-Credit-Card-and-Ticket)
-* Basic Checkout
-  * [Configure Checkout Redirect, Iframe, and LightBox](Configure-Checkout-Redirect,-Iframe-and-LightBox)
+* [Configure Credit Card and Ticket (Checkout Custom)](Configure-Credit-Card-and-Ticket)
+* [Configure Checkout Redirect, Iframe, and LightBox (Basic Checkout)](Configure-Checkout-Redirect,-Iframe-and-LightBox)
 * [Payment Notification status Settings](Payment-Notification-status-settings)
 * [FAQ](FAQ-English)
 * [Support](Support)
