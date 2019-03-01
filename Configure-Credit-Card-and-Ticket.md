@@ -2,7 +2,7 @@ This process will explain how to configure the module to accept payments with Ch
 
 1. Go to **Stores > Configuration > Sales > Payment Methods**.
 
-2. To set up the credentials go to **Mercado Pago - Custom Checkout**, you will see the field **Public Key** and **Access Token**. You can get the credentials at the link:
+2. To set up the credentials go to **Mercado Pago** > **Credentials**, you will see the field **Public Key** and **Access Token**. You can get the credentials at the link:
 
 * Argentina: [https://www.mercadopago.com/mla/account/credentials](https://www.mercadopago.com/mla/account/credentials)
 * Brazil: [https://www.mercadopago.com/mlb/account/credentials](https://www.mercadopago.com/mlb/account/credentials)
@@ -17,7 +17,7 @@ This process will explain how to configure the module to accept payments with Ch
 > * Modo Sandbox: The credentials in this way are used for testing.
 > * Modo Produção: The credentials in this way are used to receive payments in production. To use the credentials of the production mode you must complete the form "I want to go to production".
 
-3. With your credentials filled, you need to enable payment methods. Click in **Configure** and check **Enable** as **Yes**. Make this process for **Checkout Custom - Credit Card** and **Checkout Custom - Ticket** and then click on **Save Config**.
+3. With your credentials filled, you need to enable payment methods. Go to **Checkout Custom - Credit And Debit Card**, click in **Configure** and check **Enable** as **Yes**. Make this process for **Checkout Custom - Credit And Debit Card** and **Checkout Custom - Ticket** and then click on **Save Config**.
 
 ![MercadoPago Custom Checkout Configuration](https://raw.githubusercontent.com/mercadopago/cart-magento2/master/README.img/mercadopago_custom_checkout_configuration.png)
 
