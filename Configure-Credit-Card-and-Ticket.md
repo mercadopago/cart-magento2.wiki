@@ -17,7 +17,7 @@ This process will explain how to configure the module to accept payments with Ch
 > * Modo Sandbox: The credentials in this way are used for testing.
 > * Modo Produção: The credentials in this way are used to receive payments in production. To use the credentials of the production mode you must complete the form "I want to go to production".
 
-3. With your credentials filled, you need to enable payment methods. Go to **Checkout Custom - Credit And Debit Card**, click in **Configure** and check **Enable** as **Yes**. Make this process for **Checkout Custom - Credit And Debit Card** and **Checkout Custom - Ticket** and then click on **Save Config**.
+3. With your credentials filled, you need to enable payment methods. Go to **Checkout Custom - Credit And Debit Card**, click in **Configure** and check **Enable** as **Yes**. Make this process for **Checkout Custom - Credit And Debit Card** and **Checkout Custom - Offline Payment Methods (Ticket)** and then click on **Save Config**.
 
 ![MercadoPago Custom Checkout Configuration](https://raw.githubusercontent.com/mercadopago/cart-magento2/master/README.img/mercadopago_custom_checkout_configuration.png)
 
