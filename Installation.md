@@ -2,7 +2,7 @@ This process will explain the installation of the Mercado Pago module via Compos
 
 **Installation via Composer**
 
-1. Currently available two versions of modules, where each of them will provide a type of checkout:
+1. Run the command to add the module in Composer:
 
 > composer require mercadopago/magento2-plugin
 
