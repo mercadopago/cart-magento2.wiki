@@ -4,13 +4,7 @@ This process will explain the installation of the Mercado Pago module via Compos
 
 1. Currently available two versions of modules, where each of them will provide a type of checkout:
 
-* If you want to process payments with **Checkout Redirect**, you will need to install version 2.x of the Mercado Pago module. To install this version run the command:
-
-> composer require mercadopago/magento2-plugin:2.*
-
-* If you want to process payments with **Custom Checkout** with Credit Card or Ticket, use version 3.x of the module. This version is optimized for this type of checkout. To install this version run the command:
-
-> composer require mercadopago/magento2-plugin:3.*
+> composer require mercadopago/magento2-plugin
 
 2. Then update magento with new modules:
 
