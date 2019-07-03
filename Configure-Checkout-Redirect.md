@@ -1,4 +1,4 @@
-This process will explain how to configure the module to accept payments with Basic Checkout in Redirect:
+This process will explain how to configure the module to accept payments with Basic Checkout on Redirect:
 
 1. Go to **Stores > Configuration > Sales > Payment Methods**.
 
