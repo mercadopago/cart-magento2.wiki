@@ -16,7 +16,7 @@ This process will explain how to configure the module to accept payments with Ba
 > * Modo Sandbox: The credentials in this way are used for testing.
 > * Modo Produção: The credentials in this way are used to receive payments in production. To use the credentials of the production mode you must complete the form "I want to go to production".
 
-3. With your credentials filled, you need to enable payment methods. Go to **Basic Checkout - Redirect**, click in **Configure** and check **Enable** as **Yes**.
+3. With your credentials filled, you need to enable payment methods. Go to **Basic Checkout**, click in **Configure** and check **Enable** as **Yes**.
 
 ![MercadoPago Custom Checkout Configuration](https://raw.githubusercontent.com/mercadopago/cart-magento2/master/README.img/mercadopago_custom_checkout_configuration.png)
 
