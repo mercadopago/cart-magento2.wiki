@@ -20,4 +20,4 @@ This process will explain how to configure the module to accept payments with Ba
 
 ![MercadoPago Custom Checkout Configuration](https://raw.githubusercontent.com/mercadopago/cart-magento2/master/README.img/mercadopago_custom_checkout_configuration.png)
 
-4. Very good! The Checkout Custom with Credit Card and Ticket has been configured and enabled successfully!
+4. Very good! The Checkout Basic has been configured and enabled successfully!
